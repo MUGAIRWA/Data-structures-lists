@@ -22,3 +22,9 @@ my_list.extend(another_list)
 
 # printing the list after extending
 print("List after extending with another list:", my_list)
+
+# remove the last element from the list
+my_list.pop()
+
+# printing the list after popping
+print("List after popping the last element:", my_list)

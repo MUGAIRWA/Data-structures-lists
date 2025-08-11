@@ -15,3 +15,10 @@ my_list.insert(1, 15) # inserting 15 at second position
 
 # printing the list after insertion
 print("List after inserting 15 at second position:", my_list)
+
+# extending the list with another list
+another_list = [50, 60, 70]
+my_list.extend(another_list)
+
+# printing the list after extending
+print("List after extending with another list:", my_list)

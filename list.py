@@ -28,3 +28,9 @@ my_list.pop()
 
 # printing the list after popping
 print("List after popping the last element:", my_list)
+
+# sorting the list in ascending order
+my_list.sort()
+
+# printing the sorted list
+print("List after sorting:", my_list)

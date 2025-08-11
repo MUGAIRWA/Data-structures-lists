@@ -9,3 +9,9 @@ my_list.append(40)
 
 # printing the list
 print("List after appending elements:", my_list)
+
+# inserting an element at a specific position
+my_list.insert(1, 15) # inserting 15 at second position 
+
+# printing the list after insertion
+print("List after inserting 15 at second position:", my_list)
